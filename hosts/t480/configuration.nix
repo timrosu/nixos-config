@@ -9,6 +9,7 @@
     ../../modules/desktop/hyprland.nix
     ../../modules/sudo.nix
     ../../modules/utilities.nix
+    ../../modules/wireshark.nix
     ../../modules/virtual-machines/libvirt.nix
     ../../modules/hardware/intel/intel-qsv.nix
   ];
