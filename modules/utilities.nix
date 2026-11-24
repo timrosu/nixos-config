@@ -19,6 +19,6 @@
     jq
     linuxPackages.turbostat
     ttyplot
-    wireshark
+    # wireshark
   ];
 }

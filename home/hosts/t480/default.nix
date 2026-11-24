@@ -17,6 +17,7 @@
     ../../modules/desktop/hyprsunset.nix
     ../../modules/protonmail-bridge.nix
     ../../modules/thunderbird.nix
+    ../../modules/wireshark.nix
 
     ../../modules/cli/yazi
     ../../modules/cli/btop.nix
