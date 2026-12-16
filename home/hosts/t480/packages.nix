@@ -24,5 +24,6 @@
     whatweb
     pcmanfm
     tio
+    android-tools
   ];
 }
