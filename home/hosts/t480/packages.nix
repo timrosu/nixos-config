@@ -25,5 +25,6 @@
     pcmanfm
     tio
     android-tools
+    prek
   ];
 }
